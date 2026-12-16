@@ -1,0 +1,170 @@
+[
+  {
+    "slide_id": "S01",
+    "role": "hook",
+    "title": "AI 選股系統模擬交易報告",
+    "speaker_intent": "交代這是另一個實驗：程式自己跑，不是我手動買。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S02",
+    "role": "problem",
+    "title": "大盤跌 23%，兩個帳戶都只小賠",
+    "speaker_intent": "先講結果。",
+    "media": "trading-slides/slides/stock-radar-report/assets/equity.png",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S03",
+    "role": "insight",
+    "title": "賠得少，主要是因為大部分時間沒買",
+    "speaker_intent": "主動說明成績好看的真正原因，避免被誤會成選股強。",
+    "media": "trading-slides/slides/stock-radar-report/assets/exposure.png",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S04",
+    "role": "method",
+    "title": "系統每天自動跑，只推播建議，不會下單",
+    "speaker_intent": "讓聽眾知道系統一天在做什麼。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S05",
+    "role": "method",
+    "title": "兩組最大的差別：買之前要不要過 AI 這關",
+    "speaker_intent": "說明對照實驗的設計。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S06",
+    "role": "evidence",
+    "title": "10/22 南電：AI 正反方吵完，結論是等拉回買進",
+    "speaker_intent": "用一個真實例子看 AI 怎麼討論。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S07",
+    "role": "insight",
+    "title": "同一天同一檔：系統買 257 股，我買 2,000 股",
+    "speaker_intent": "全場重點：差別在部位大小和停損。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S08",
+    "role": "evidence",
+    "title": "AI 組買了 17 筆：平倉 11 筆，4 賺 7 賠，合計 -17.1 萬",
+    "speaker_intent": "給完整紀錄。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S09",
+    "role": "evidence",
+    "title": "純規則組平倉 25 筆：8 賺 17 賠，合計 -5.9 萬",
+    "speaker_intent": "看出賺少次、賺大筆的結構。",
+    "media": "trading-slides/slides/stock-radar-report/assets/rule_trades.png",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S10",
+    "role": "evidence",
+    "title": "AI 組賺最多的一筆：騰輝電子，4 天賺 7.3 萬",
+    "speaker_intent": "成功案例。",
+    "media": "trading-slides/slides/stock-radar-report/assets/k_6672.png",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S11",
+    "role": "evidence",
+    "title": "AI 組賠最多的一筆：大聯大，失效條件寫了卻沒觸發",
+    "speaker_intent": "找到系統的一個漏洞。",
+    "media": "trading-slides/slides/stock-radar-report/assets/k_3702.png",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S12",
+    "role": "evidence",
+    "title": "論點失效有用的一次：中華電賺 3 萬出場",
+    "speaker_intent": "同一個機制成功的例子，也指出 AI 會寫錯。",
+    "media": "trading-slides/slides/stock-radar-report/assets/k_2412.png",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S13",
+    "role": "insight",
+    "title": "停損 20 次賠 79.5 萬，到第二目標 6 次賺回 50.4 萬",
+    "speaker_intent": "拆解損益結構。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S14",
+    "role": "insight",
+    "title": "大盤跌下來之後，AI 才開始拒絕買進",
+    "speaker_intent": "說明 AI 是跟著市場反應，沒有預測。",
+    "media": "trading-slides/slides/stock-radar-report/assets/arbiter.png",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S15",
+    "role": "insight",
+    "title": "被擋掉沒買的 39 筆，只有 2 筆會賺",
+    "speaker_intent": "最意外的發現：部位控管比選股有用。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S16",
+    "role": "insight",
+    "title": "六種選股訊號，只有投信作帳平均是賺的",
+    "speaker_intent": "檢討訊號，也連回手動交易的理由。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S17",
+    "role": "insight",
+    "title": "我按略過的，比我按進場的準",
+    "speaker_intent": "檢討自己的判斷。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S18",
+    "role": "evidence",
+    "title": "三個月跑了 8,552 次排程，失敗 134 次，還有兩段沒在跑",
+    "speaker_intent": "交代系統穩定度和成本。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S19",
+    "role": "limits",
+    "title": "還不能說 AI 有沒有比較會選股",
+    "speaker_intent": "誠實講限制。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S20",
+    "role": "action",
+    "title": "接下來要改的四件事",
+    "speaker_intent": "收在具體改進。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S21",
+    "role": "appendix",
+    "title": "資料來源",
+    "speaker_intent": "備查。",
+    "media": "",
+    "recommended_renderer": "open-slide"
+  }
+]

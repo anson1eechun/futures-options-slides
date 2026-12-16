@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.DS_Store
+__pycache__/
+.claude/
+
+# 封面學號只留在本機
+.env.local
+*.pdf
+*.pptx
+
+# 這些檔案會記錄本機路徑
+humanize/run/run_manifest.json
+humanize/run/router_plan.json
+humanize/run/commands/
+humanize/run/outputs/qa/final_manifest.json
