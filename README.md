@@ -5,7 +5,7 @@
 | 簡報 | 內容 | 頁數 |
 | --- | --- | --- |
 | [期貨與選擇權實務交易報告](https://anson1eechun.github.io/futures-options-slides/s/trading-report) | 我在股市大富翁手動買賣台指期和股票的紀錄、理由和檢討 | 32 |
-| [AI 選股系統模擬交易報告](https://anson1eechun.github.io/futures-options-slides/s/stock-radar-report) | 自己寫的選股系統 [stock-radar](https://github.com/anson1eechun/stock-radar) 跑兩個模擬帳戶的結果，分成系統設定、AI 組、規則組 | 30 |
+| [AI 選股系統模擬交易報告](https://anson1eechun.github.io/futures-options-slides/s/stock-radar-report) | 自己寫的選股系統 [stock-radar](https://github.com/anson1eechun/stock-radar) 跑兩個模擬帳戶的結果，分成系統設定、AI 組、規則組 | 29 |
 
 用左右方向鍵換頁。
 

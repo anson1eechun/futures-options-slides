@@ -687,7 +687,6 @@ const RuleScore: Page = () => (
       <Big label="沒買的建議占掉的名額" value="平均 4.8 個" note="上限 12 檔，把沒買的也算進去，最多占過 8 個" />
       <Big label="名額全滿，一檔都不能選" value="13 天" />
     </div>
-    <Os top={912} width={1760}>規則寫了快兩百行，最後一關靠排隊。</Os>
   </Frame>
 );
 
@@ -731,49 +730,6 @@ const RuleExample: Page = () => (
       <Text>那 5 天外資賣超南電 5,606 張，系統有這個數字，但這兩條規則都不檢查。</Text>
     </div>
     <Os top={912} width={1760}>每一條都及格，然後賠錢。</Os>
-  </Frame>
-);
-
-const SideRow = ({ what, sys, me }: { what: string; sys: string; me: string }) => (
-  <div style={{ display: 'grid', gridTemplateColumns: '150px 330px 330px', columnGap: 20, padding: '14px 0', borderTop: `2px solid ${rule}`, fontSize: 30, lineHeight: '44px' }}>
-    <span style={{ color: muted }}>{what}</span>
-    <span>{sys}</span>
-    <span>{me}</span>
-  </div>
-);
-
-const SameDay: Page = () => (
-  <Frame title="同一天同一檔：系統買 257 股，我買 2,000 股" note="左邊是 10/22 07:45 推播的原文節錄。我的部分是股市大富翁帳戶，含未實現損益。" part="規則組">
-    <Quote left={80} top={168} width={850} height={290} head="Discord 推播　規則組 #147 南電">
-      <Q>買進區間 1320–1380｜停損 1185（-12.2%）</Q>
-      <Q color="#FFD60A" bold>帳戶配置 257 股，約 35.5 萬，權益 3.5%，單筆風險 0.50%</Q>
-      <Q>失效條件：收盤跌破季線 1195</Q>
-    </Quote>
-    <Quote left={80} top={482} width={850} height={252} head="Discord 推播　AI 組 #148 南電">
-      <Q color="#FFD60A" bold>帳戶：不配置</Q>
-      <Q>風險調整後部位只有 2.5%，低於最小部位 3%；訊號仍會追蹤績效</Q>
-    </Quote>
-    <div style={{ position: 'absolute', left: 990, top: 168, width: 850 }}>
-      <div style={{ display: 'grid', gridTemplateColumns: '150px 330px 330px', columnGap: 20, paddingBottom: 14, fontSize: 32, lineHeight: '44px', fontWeight: 700 }}>
-        <span />
-        <span>規則組</span>
-        <span>我</span>
-      </div>
-      <SideRow what="買進" sys="1,370 元 × 257 股" me="1,340 元 × 2,000 股" />
-      <SideRow what="金額" sys="35 萬" me="268 萬" />
-      <SideRow what="停損" sys="10/30 賣在 1,160" me="沒有設" />
-      <div style={{ display: 'grid', gridTemplateColumns: '150px 330px 330px', columnGap: 20, padding: '14px 0', borderTop: `2px solid ${rule}`, fontSize: 30, lineHeight: '60px' }}>
-        <span style={{ color: muted }}>損益</span>
-        <span style={{ fontSize: 44, fontWeight: 700, color: loss }}>-5.6 萬</span>
-        <span style={{ fontSize: 44, fontWeight: 700, color: loss }}>-115.8 萬</span>
-      </div>
-      <Line m="10px 0 24px" />
-      <Heading>差在哪裡</Heading>
-      <Text>買的金額是系統的 8 倍，賠的金額是 21 倍。</Text>
-      <Text>系統跌破停損就賣，抱 8 天，賠 16%。</Text>
-      <Text>我 11/5 才賣 1 張，另 1 張抱到 12/16，合計賠 43%。</Text>
-    </div>
-    <Os top={900} width={1760}>系統說買 257 股，我聽成買兩張。</Os>
   </Frame>
 );
 
@@ -992,7 +948,7 @@ const Next: Page = () => (
       <ChangeRow what="規則看大盤" now="大盤偏空只會買少一點" next="大盤跌破季線時，只買分數最高的一檔，或先不買" />
       <ChangeRow what="名額和同分" now="沒買的建議也占名額，同分看排序" next="只算真的有買的，同分就比成交量和法人買超" />
       <ChangeRow what="滑價" now="算 0，績效比真的下單好看" next="每次成交先扣 0.1%，再看兩組有沒有賺" />
-      <ChangeRow what="我的手動單" now="系統建議 257 股，我買 2,000 股" next="張數照系統算的買；系統說不配置，我就不買" />
+      <ChangeRow what="我的手動單" now="南電系統建議 257 股，我買 2,000 股" next="張數照系統算的買；系統說不配置，我就不買" />
       <Line m="0" />
     </div>
     <p style={{ position: 'absolute', left: 80, top: 850, width: 1760, margin: 0, fontSize: 34, lineHeight: '50px', fontWeight: 700 }}>
@@ -1047,7 +1003,6 @@ export const notes: (string | undefined)[] = [
   `規則組有五條規則，符合任何一條就是候選。拉回月線是多頭裡回檔到月線附近。法人連買是 5 天買 4 天以上。營收成長是年增 30% 以上。突破前高是創 55 天新高而且放量。投信作帳只在季底用。五條都只看個股，沒有一條看大盤，所以大盤一直跌，它還是繼續選股。`,
   `候選常常有一兩百檔，要靠分數選。我回頭檢查發現兩個漏洞。第一，分數有上限，有 19 天第 5 名有 10 檔以上同分，等於看排序決定。第二，同時最多 12 檔，但是沒買的建議也占名額，平均占掉快 5 個，有 13 天名額全滿，完全不能選新的。`,
   `用南電走一遍。月線在季線上面，股價剛好拉回月線附近，RSI 52，營收年增 57.8%，每一條都過，總分 1.1。停損算出來是 1,185，換算成 257 股。隔天買在 1,370，10 月 30 日跳空跌破停損，賠 5.6 萬。外資那 5 天賣超 5,606 張，系統有資料，但這兩條規則不看。`,
-  `同一天我也買了南電。規則組買 257 股，AI 組因為部位太小沒買，我買了兩張。規則組跌破停損就賣，賠 5.6 萬。我沒有設停損，一張拖到 11 月 5 日才賣，另一張到現在還留著，合計賠 115.8 萬。選到同一檔股票，差別在買多少和有沒有停損。`,
   `規則組平倉 25 筆，賺 8 筆、賠 17 筆。賠的次數多，但每筆賠得少，靠前四名補回七成。賠最多的剛好也是南電。`,
   `系統每週統計每條規則的成績。只有投信作帳平均是賺的。帳戶賠最多的是法人連買，11 筆只有 2 筆賺。營收成長的勝率只有 16%，偏偏我手動買的四檔股票，理由都有營收成長。`,
   `系統會自動停用成績差的規則。10 月底停掉拉回月線，11 月停掉營收成長和法人連買，之後幾乎只剩突破前高可以用。問題是要先賠夠多筆才會停，而且停用後幾乎沒有新紀錄，行情變好也很難恢復。`,
@@ -1068,7 +1023,7 @@ export default [
   Cover, Result, Exposure,
   System, Levels, Sizing, Costs, Fills, Groups,
   PartAi, AiFlow, Debate, AiLog, Case6672, Case3702, Case2412, Arbiter,
-  PartRule, RuleEntry, RuleScore, RuleExample, SameDay, RuleLog, Signals, RuleRetire,
+  PartRule, RuleEntry, RuleScore, RuleExample, RuleLog, Signals, RuleRetire,
   Exits, Filter, Limits, Next,
   Sources,
 ] satisfies Page[];

@@ -169,14 +169,6 @@
   },
   {
     "slide_id": "S22",
-    "role": "insight",
-    "title": "同一天同一檔：系統買 257 股，我買 2,000 股",
-    "speaker_intent": "全場重點：差別在部位大小和停損。",
-    "media": "",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S23",
     "role": "evidence",
     "title": "規則組平倉 25 筆：8 賺 17 賠，合計 -5.9 萬",
     "speaker_intent": "看出賺少次、賺大筆的結構。",
@@ -184,7 +176,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S24",
+    "slide_id": "S23",
     "role": "insight",
     "title": "五條規則裡，只有投信作帳平均是賺的",
     "speaker_intent": "檢討每條規則的成績，也連回手動交易的理由。",
@@ -192,7 +184,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S25",
+    "slide_id": "S24",
     "role": "insight",
     "title": "規則一條條被停用，11 月中後幾乎只剩突破前高",
     "speaker_intent": "說明自動淘汰機制和它的問題。",
@@ -200,7 +192,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S26",
+    "slide_id": "S25",
     "role": "insight",
     "title": "停損 20 次賠 79.5 萬，到第二目標 6 次賺回 50.4 萬",
     "speaker_intent": "用出場原因比較兩組。",
@@ -208,7 +200,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S27",
+    "slide_id": "S26",
     "role": "insight",
     "title": "被擋掉沒買的 39 筆，只有 2 筆會賺",
     "speaker_intent": "最意外的發現：部位控管比選股有用。",
@@ -216,7 +208,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S28",
+    "slide_id": "S27",
     "role": "limits",
     "title": "還不能說 AI 有沒有比較會選股",
     "speaker_intent": "誠實講限制。",
@@ -224,7 +216,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S29",
+    "slide_id": "S28",
     "role": "action",
     "title": "接下來要改的五件事",
     "speaker_intent": "收在具體改進。",
@@ -232,7 +224,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S30",
+    "slide_id": "S29",
     "role": "appendix",
     "title": "資料來源",
     "speaker_intent": "備查。",
