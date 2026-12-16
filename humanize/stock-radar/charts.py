@@ -68,7 +68,7 @@ def equity():
     for ys, c, lab, lw, dy in (
         (bench, '#A9B1C2', '加權指數', 3, 0),
         ([(float(eq[d]['ai']['equity']) / 1e7 - 1) * 100 for d in days], AI, 'AI 組', 4, -1.15),
-        ([(float(eq[d]['rule']['equity']) / 1e7 - 1) * 100 for d in days], RU, '純規則組', 4, 1.0),
+        ([(float(eq[d]['rule']['equity']) / 1e7 - 1) * 100 for d in days], RU, '規則組', 4, 1.0),
     ):
         a.plot(X, ys, color=c, lw=lw, solid_joinstyle='round')
         a.text(X[-1] + dt.timedelta(days=1), ys[-1] + dy, f'{lab} {ys[-1]:+.1f}%', color=c, fontsize=fs(25), va='center')
@@ -85,7 +85,7 @@ def exposure():
     a = f.add_axes([.075, .075, .735, .885], facecolor=BG)
     a.axvspan(dt.date(2026, 11, 3), dt.date(2026, 12, 11), color='#232938', zorder=0)
     a.text(dt.date(2026, 11, 22), 55, 'AI 組 11/3 到 12/11 完全空手', color=TX, fontsize=fs(24), ha='center', va='center')
-    for g, c, lab in (('rule', RU, '純規則組'), ('ai', AI, 'AI 組')):
+    for g, c, lab in (('rule', RU, '規則組'), ('ai', AI, 'AI 組')):
         ys = [float(eq[d][g]['market_value']) / float(eq[d][g]['equity']) * 100 for d in days]
         a.plot(X, ys, color=c, lw=4, solid_joinstyle='round')
         a.text(X[-1] + dt.timedelta(days=1), ys[-1], f'{lab} {ys[-1]:.0f}%', color=c, fontsize=fs(25), va='center')
@@ -193,6 +193,50 @@ def rule_trades():
     print(len(P), sum(float(p['net_pnl']) for p in P), sum(float(p['net_pnl']) for p in P[:3]))
 
 
+def rule_timeline():
+    """五條進場規則哪段時間能用，每個點是一筆建議。停用日取自每週檢討。"""
+    status = {o['rec_id']: o['status'] for o in rows('logs/portfolio_orders.csv')}
+    key = (('突破前', '突破前高'), ('外資加投信', '法人連買'), ('拉回至月線', '拉回月線'), ('營收年增', '營收成長'), ('作帳', '投信作帳'))
+    order = ['拉回月線', '營收成長', '法人連買', '突破前高', '投信作帳']
+    pts = collections.defaultdict(lambda: collections.defaultdict(list))
+    for r in rows('logs/recommendations_full.csv'):
+        if r['mode'] == 'live' and r['grp'] == 'rule':
+            name = next(v for k, v in key if k in r['thesis'])
+            pts[name][dt.date.fromisoformat(r['issued_at'][:10])].append(status[r['id']] != 'skipped')
+    first, last = dt.date(2026, 9, 24), dt.date(2026, 12, 17)
+    off = {'拉回月線': dt.date(2026, 10, 31), '營收成長': dt.date(2026, 11, 7), '法人連買': dt.date(2026, 11, 14)}
+    f = fig(1180, 700)
+    a = f.add_axes([.125, .085, .86, .80], facecolor=BG)
+    for i, n in enumerate(order):
+        on = [(first, off.get(n, last))]
+        if n == '投信作帳':
+            on = [(first, dt.date(2026, 10, 1)), (dt.date(2026, 12, 11), last)]
+        a.barh(i, (last - first).days, .74, left=first, color='#1D2331', zorder=1)
+        for b, e in on:
+            a.barh(i, (e - b).days, .74, left=b, color='#234A73', zorder=2)
+        if n in off:
+            a.text(off[n] + dt.timedelta(days=1.2), i, f'{off[n].month}/{off[n].day} 停用', color=TX, fontsize=fs(24), va='center', zorder=5)
+        if n == '投信作帳':
+            a.text(dt.date(2026, 11, 5), i, '只在季底前 20 天啟用', color=MU, fontsize=fs(24), va='center', ha='center', zorder=5)
+        for d, v in pts[n].items():
+            for j, bought in enumerate(sorted(v, reverse=True)):
+                y = i + (j - (len(v) - 1) / 2) * .145
+                a.scatter([d], [y], s=105, color=RU if bought else 'none', edgecolors=RU if bought else '#B4BCCB', linewidths=2.4, zorder=6)
+        a.text(-.012, i, n, transform=a.get_yaxis_transform(), color=TX, fontsize=fs(26), va='center', ha='right')
+    month_ticks(a)
+    a.set_xlim(first - dt.timedelta(days=1), last)
+    a.set_ylim(4.5, -.5)
+    a.set_yticks([])
+    clean(a)
+    for x, fc, ec, lab in ((.13, RU, RU, '帳戶有買'), (.27, 'none', '#B4BCCB', '有建議但沒買')):
+        f.text(x, .945, '●' if fc != 'none' else '○', color=ec, fontsize=fs(26), va='center')
+        f.text(x + .025, .945, lab, color=TX, fontsize=fs(24), va='center')
+    f.text(.465, .945, '■', color='#234A73', fontsize=fs(28), va='center')
+    f.text(.49, .945, '這條規則能用的期間', color=TX, fontsize=fs(24), va='center')
+    save(f, 'rule_timeline')
+    print({n: (sum(map(len, pts[n].values())), sum(map(sum, pts[n].values()))) for n in order})
+
+
 def cover_points():
     """封面折線：三條線畫在 1920x520 的框裡。"""
     b0 = float(eq[days[0]]['ai']['benchmark'])
@@ -209,6 +253,7 @@ if __name__ == '__main__':
     exposure()
     arbiter()
     rule_trades()
+    rule_timeline()
     kline('6672', '騰輝電子-KY 6672　日 K', '2026-09-14', '2026-10-22', ('2026-09-29', 322.5, (-18, 14, 'right', 'bottom')),
           [(425.5, '第二目標 425.5', UP), (371, '第一目標 371', UP), (279.5, '停損 279.5', DN)],
           [('2026-10-01', 376.5, '10/1 賣一半 376.5', (20, -22, 'left', 'top')), ('2026-10-02', 425.5, '10/2 賣完 425.5', (-18, 16, 'right', 'bottom'))])
