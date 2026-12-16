@@ -152,10 +152,9 @@ const LEGEND_TV = '黃線：我的成交價　黃點：成交的時間　白帶�
 const LEGEND_BUY = '黃線：我的成交價　黃點：成交的時間　藍線：VWAP';
 const LEGEND_SETTLE = '黃線：最後結算價　藍線：VWAP';
 
-/** 幹話專用。 */
+/** 每頁最下面的一句話，內容寫在各頁自己的 os 或 children。 */
 const Os = ({ left = 80, top = 936, width = 1110, children }: { left?: number; top?: number; width?: number; children: string }) => (
   <p style={{ position: 'absolute', left, top, width, margin: 0, fontSize: 28, lineHeight: '42px' }}>
-    <span style={{ color: muted }}>內心 OS：</span>
     {children}
   </p>
 );
@@ -258,7 +257,7 @@ const Cover: Page = () => (
       資訊四丁　李鈞盛{STUDENT_ID && `　${STUDENT_ID}`}
     </p>
     <p style={{ position: 'absolute', left: 104, top: 994, width: 1100, margin: 0, fontSize: 22, lineHeight: '32px', color: '#9AA3B2' }}>
-      灰線：加權指數每日收盤（9/21 到 12/16）　黃點：我進場的日子
+      {''}<br />{''}
     </p>
   </div>
 );
@@ -436,7 +435,7 @@ const T1008: Page = () => (
         <Review>當晚夜盤最低 48,413，帳面虧 48 萬。</Review>
       </>
     }
-    os="買在山頂，風景很好，就是有點冷。"
+    os="買在山頂，風景很好。"
     source="圖：TradingView 截圖，黃線和黃點是後來標的。資料：證交所、期交所、壹蘋新聞網。"
   />
 );
@@ -800,7 +799,7 @@ const VAccount: Page = () => (
     <Column left={980} width={860}>
       <Shot w={860} h={344} src={ev_fut_pl} claim="期貨已實現損益" from="三筆合計 -1,968,930 元" />
     </Column>
-    <p style={{ position: 'absolute', left: 980, top: 620, width: 860, margin: 0, fontSize: 28, lineHeight: '42px' }}>綠色寫虧損 看起來很環保。</p>
+    <p style={{ position: 'absolute', left: 980, top: 620, width: 860, margin: 0, fontSize: 28, lineHeight: '42px', translate: '0px 370px' }}>綠色寫虧損 看起來很環保。</p>
   </Frame>
 );
 

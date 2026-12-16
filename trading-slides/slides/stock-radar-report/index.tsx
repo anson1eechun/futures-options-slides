@@ -239,7 +239,7 @@ const JobRow = ({ when, what, out }: { when: string; what: string; out: string }
 );
 
 const System: Page = () => (
-  <Frame title="系統每天自動跑，只推播建議，不會下單" note="推播和 AI 發言的期間是 9/25 到 12/16。" part="系統設定">
+  <Frame title="系統每天自動跑" note="推播和 AI 發言的期間是 9/25 到 12/16。" part="系統設定">
     <div style={{ position: 'absolute', left: 80, top: 160, width: 1760 }}>
       <JobRow when="06:30" what="看大盤狀態，用規則篩出候選股，再讓 AI 正反方辯論" out="今天要不要買、買哪幾檔" />
       <JobRow when="07:45" what="算好買進區間、停損和目標價" out="推播建議到 Discord" />
@@ -316,7 +316,7 @@ const Sizing: Page = () => (
       <Reason tag="大盤" w={90}>加權指數和月線、季線</Reason>
       <Reason tag="外資" w={90}>現貨買賣超、台指期部位</Reason>
     </div>
-    <Os top={912} width={1760}>偏空只會買少一點，不會停止買進。這點後面會看到後果。</Os>
+    <Os top={912} width={1760}>偏空只會買少一點，不會停止買進。</Os>
   </Frame>
 );
 
@@ -438,7 +438,7 @@ const PartAi: Page = () => (
 );
 
 const PartRule: Page = () => (
-  <PartPage part="第二部分" name="規則組" color="#5AA9FF" line="五條規則，符合就買，不問 AI" facts={[['報酬率', '-0.26%'], ['買進', '31 筆'], ['平倉勝率', '32%'], ['平均持股', '21%']]} />
+  <PartPage part="第二部分" name="規則組" color="#5AA9FF" line="五條規則，符合就買" facts={[['報酬率', '-0.26%'], ['買進', '31 筆'], ['平倉勝率', '32%'], ['平均持股', '21%']]} />
 );
 
 /* ---------- 第一部分：AI 組 ---------- */

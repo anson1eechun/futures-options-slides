@@ -24,6 +24,7 @@ npm run dev
 - `trading-slides/slides/`：兩份簡報的原始碼和圖片，用 [open-slide](https://www.npmjs.com/package/@open-slide/core) 製作
 - `humanize/`：第一份的大綱和講稿，流程參考 [humanize-ppt](https://github.com/LearnPrompt/humanize-ppt)
 - `humanize/stock-radar/`：第二份的大綱和講稿
+- `*-講稿.txt`：兩份簡報的講稿，照頁碼排
 - `humanize/plan.py`、`humanize/stock-radar/plan.py`：改完講稿後執行，會寫回簡報的備忘稿
 
 畫圖用的 `charts.py` 需要原始行情和交易紀錄，那些資料沒有放進來。

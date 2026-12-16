@@ -26,7 +26,7 @@
   {
     "slide_id": "S04",
     "role": "method",
-    "title": "系統每天自動跑，只推播建議，不會下單",
+    "title": "系統每天自動跑",
     "speaker_intent": "讓聽眾知道系統一天在做什麼。",
     "media": "",
     "recommended_renderer": "open-slide"
