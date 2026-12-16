@@ -634,7 +634,7 @@ const Case2412: Page = () => (
 );
 
 const Arbiter: Page = () => (
-  <Frame title="大盤跌下來之後，AI 才開始拒絕買進" note="仲裁成功的 356 次。12/14 那週只有三天，10/26 那週只有一天有紀錄。" part="AI 組">
+  <Frame title="大盤跌下來之後，AI 才開始拒絕買進" note="仲裁成功的 356 次。柱子上方是那週的判斷次數。" part="AI 組">
     <img src={arbiter} alt="每週 AI 仲裁結果的比例" style={{ position: 'absolute', left: 80, top: 168, width: 1180, height: 700 }} />
     <div style={RIGHT}>
       <Big label="10/5 到 10/16" value="90% 說買" note="大盤都收在 46,970 以上" />
@@ -768,12 +768,12 @@ const SameDay: Page = () => (
         <span style={{ fontSize: 44, fontWeight: 700, color: loss }}>-115.8 萬</span>
       </div>
       <Line m="10px 0 24px" />
-      <Heading>我那天按了什麼</Heading>
-      <Reason tag="08:26" w={110}>在 Discord 按「略過」</Reason>
-      <Reason tag="10:01" w={110}>手動買進 2 張南電</Reason>
-      <Reason tag="10:35" w={110}>回頭按「已進場」</Reason>
+      <Heading>差在哪裡</Heading>
+      <Text>買的金額是系統的 8 倍，賠的金額是 21 倍。</Text>
+      <Text>系統跌破停損就賣，抱 8 天，賠 16%。</Text>
+      <Text>我 11/5 才賣 1 張，另 1 張抱到 12/16，合計賠 43%。</Text>
     </div>
-    <Os top={900} width={1760}>系統叫我少買，我按了略過，然後買了它的 8 倍。</Os>
+    <Os top={900} width={1760}>系統說買 257 股，我聽成買兩張。</Os>
   </Frame>
 );
 
@@ -910,15 +910,15 @@ const CompareBar = ({ label, sub, width, value, color }: { label: string; sub: s
 );
 
 const Filter: Page = () => (
-  <Frame title="被擋掉沒買的 39 筆，只有 2 筆會賺" note="上線後跳過 55 筆建議：54 筆因為部位太小，1 筆因為資金不足。其中 39 筆已結案。" part="兩組比較">
+  <Frame title="被擋掉沒買的 39 筆，只有 2 筆會賺" note="上線後有 55 筆建議沒買：54 筆因為部位太小，1 筆因為資金不足。其中 39 筆已結案。" part="兩組比較">
     <div style={{ position: 'absolute', left: 80, top: 176, width: 1180 }}>
       <div style={{ fontSize: 30, lineHeight: '42px', color: muted, marginBottom: 26 }}>賺錢的比例</div>
       <CompareBar label="帳戶有買" sub="36 筆，平均 -0.09R" width={300} value="33%" color={gain} />
-      <CompareBar label="帳戶跳過" sub="39 筆，平均 -0.88R" width={46} value="5%" color={gain} />
+      <CompareBar label="帳戶沒買" sub="39 筆，平均 -0.88R" width={46} value="5%" color={gain} />
     </div>
     <div style={{ position: 'absolute', left: 80, top: 640, width: 1180 }}>
       <Line m="0 0 24px" />
-      <Text top={0}>跳過的兩筆贏家：騰輝電子（規則組，+2.38R）和安碁資訊（+1.81R）。</Text>
+      <Text top={0}>沒買到的兩筆贏家：騰輝電子（規則組，+2.38R）和安碁資訊（+1.81R）。</Text>
       <Text>這是事後看的結果，樣本也不多，不能當成規則一直有效的證明。</Text>
     </div>
     <div style={RIGHT}>
@@ -931,60 +931,6 @@ const Filter: Page = () => (
       <Text top={0}>壞消息越多，部位越小，小到一個程度就不買了。結果這條規則擋掉的，幾乎都是會賠錢的單。</Text>
     </div>
     <Os top={912} width={1760}>整套系統最會選股的，是那行「低於 3% 不買」。</Os>
-  </Frame>
-);
-
-const TookRow = ({ name, r, color }: { name: string; r: string; color: string }) => (
-  <div style={{ display: 'flex', justifyContent: 'space-between', padding: '12px 0', borderTop: `2px solid ${rule}`, fontSize: 30, lineHeight: '44px' }}>
-    <span>{name}</span>
-    <span style={{ fontWeight: 700, color }}>{r}</span>
-  </div>
-);
-
-const Buttons: Page = () => (
-  <Frame title="我按略過的，比我按進場的準" note="共 26 筆建議按過按鈕，按兩次的算最後一次。" part="備用">
-    <div style={{ position: 'absolute', left: 80, top: 176, width: 820 }}>
-      <Heading>按「略過」21 筆</Heading>
-      <div style={{ fontSize: 150, lineHeight: '190px', fontWeight: 700 }}>14 / 16</div>
-      <Text top={0}>已結案的 16 筆裡，14 筆真的賠錢。</Text>
-      <Text>錯過的是台塑化（+1.73R）和中華電（+1.23R）。</Text>
-      <Line m="30px 0 26px" />
-      <Text top={0}>不過上線後已結案的 75 筆建議，本來就有 61 筆賠錢，閉著眼睛按略過也有八成會對。</Text>
-    </div>
-    <div style={{ position: 'absolute', left: 1020, top: 176, width: 820 }}>
-      <Heading>按「已進場」5 筆</Heading>
-      <div style={{ height: 14 }} />
-      <TookRow name="10/8 技嘉" r="-1.15R" color={loss} />
-      <TookRow name="10/22 尖點" r="-1.00R" color={loss} />
-      <TookRow name="10/22 南電" r="-1.14R" color={loss} />
-      <TookRow name="11/26 訊達" r="還沒結案" color={muted} />
-      <TookRow name="12/3 安碁資訊" r="+1.81R" color={gain} />
-      <Line m="0 0 26px" />
-      <Text top={0}>表裡是系統模擬的結果。我自己的帳戶只真的買了尖點和南電，而且兩檔買之前都先按了略過。</Text>
-    </div>
-    <Os top={912} width={1760}>第一直覺是對的，可惜我有第二直覺。</Os>
-  </Frame>
-);
-
-const Ops: Page = () => (
-  <Frame title="三個月跑了 8,552 次排程，失敗 134 次，還有兩段沒在跑" note="期間 9/25 到 12/16。費用只含仲裁和情境劇本用的雲端模型。" part="備用">
-    <div style={{ position: 'absolute', left: 80, top: 176, width: 1760, display: 'flex', gap: 24 }}>
-      <Big label="失敗率" value="1.6%" note="134 / 8,552 次" />
-      <div style={{ width: 130 }} />
-      <Big label="雲端 AI 費用" value="11.5 美元" note="其他都在自己電腦上跑" />
-      <div style={{ width: 130 }} />
-      <Big label="有紀錄的交易日" value="48 / 55 天" note="少了 7 天的帳戶紀錄" />
-    </div>
-    <div style={{ position: 'absolute', left: 80, top: 420, width: 1760 }}>
-      <JobRow when="9/29" what="網路連不上證交所和櫃買中心，一天失敗 98 次" out="隔天恢復，占全部失敗的七成" />
-      <JobRow when="10/27 到 10/29" what="系統幾乎沒有執行紀錄" out="10/30 恢復後，一次處理多筆停損" />
-      <JobRow when="11/16 到 11/17" what="完全沒有執行紀錄" out="隔天 11/18 大盤急殺" />
-      <JobRow when="12/16" what="資料庫被鎖住，一次盤中監控寫入失敗" out="下一輪自動恢復" />
-    </div>
-    <p style={{ position: 'absolute', left: 80, top: 836, width: 1760, margin: 0, fontSize: 30, lineHeight: '44px' }}>
-      如果是真的下單，沒在跑的那幾天等於沒有停損。
-    </p>
-    <Os top={906} width={1760}>平常都好好的，要跌的時候先請假。這點也很像我。</Os>
   </Frame>
 );
 
@@ -1035,7 +981,7 @@ const ChangeRow = ({ what, now, next }: { what: string; now: string; next: strin
 );
 
 const Next: Page = () => (
-  <Frame title="接下來要改的六件事">
+  <Frame title="接下來要改的五件事">
     <div style={{ position: 'absolute', left: 80, top: 168, width: 1760 }}>
       <div style={{ display: 'grid', gridTemplateColumns: '210px 690px 780px', columnGap: 40, paddingBottom: 12, fontSize: 28, lineHeight: '40px', color: muted }}>
         <span />
@@ -1047,7 +993,6 @@ const Next: Page = () => (
       <ChangeRow what="名額和同分" now="沒買的建議也占名額，同分看排序" next="只算真的有買的，同分就比成交量和法人買超" />
       <ChangeRow what="滑價" now="算 0，績效比真的下單好看" next="每次成交先扣 0.1%，再看兩組有沒有賺" />
       <ChangeRow what="我的手動單" now="系統建議 257 股，我買 2,000 股" next="張數照系統算的買；系統說不配置，我就不買" />
-      <ChangeRow what="停機" now="系統停掉時，自己沒辦法通知我" next="另外放一支小程式，一小時沒有執行紀錄就通知我" />
       <Line m="0" />
     </div>
     <p style={{ position: 'absolute', left: 80, top: 850, width: 1760, margin: 0, fontSize: 34, lineHeight: '50px', fontWeight: 700 }}>
@@ -1069,10 +1014,9 @@ const Sources: Page = () => (
     <div style={{ position: 'absolute', left: 80, top: 176, width: 1760 }}>
       <SourceRow what="帳戶權益、持股、損益" from="equity_daily.csv、positions.csv、trades_detail.csv（手續費和稅也在這裡），只用 9/24 上線後的" />
       <SourceRow what="AI 辯論原文" from="logs/llm_debate_arbiter_bull_bear.csv，1,581 筆" />
-      <SourceRow what="建議、跳過原因、追蹤結果" from="logs/recommendations_full.csv、portfolio_orders.csv、tracking_full.csv" />
+      <SourceRow what="建議、沒買的原因、追蹤結果" from="logs/recommendations_full.csv、portfolio_orders.csv、tracking_full.csv" />
       <SourceRow what="推播原文、論點失效警報" from="logs/outbox.log、outbox_messages.csv、invalidation_alerts.csv" />
-      <SourceRow what="我的按鈕紀錄" from="logs/user_actions.csv" />
-      <SourceRow what="訊號統計、大盤狀態、排程" from="logs/signal_stats.csv、market_regime.csv、job_runs.csv" />
+      <SourceRow what="訊號統計、大盤狀態" from="logs/signal_stats.csv、market_regime.csv" />
       <SourceRow what="個股日 K" from="Yahoo Finance，用來畫圖，並核對成交價有落在當天高低點之間" />
       <SourceRow what="我的手動交易" from="另一份報告「期貨與選擇權實務交易報告」，資料來自股市大富翁" />
       <SourceRow what="選股規則和價位公式" from="github.com/anson1eechun/stock-radar 的 screening.py、levels.py、risk.py" />
@@ -1103,16 +1047,14 @@ export const notes: (string | undefined)[] = [
   `規則組有五條規則，符合任何一條就是候選。拉回月線是多頭裡回檔到月線附近。法人連買是 5 天買 4 天以上。營收成長是年增 30% 以上。突破前高是創 55 天新高而且放量。投信作帳只在季底用。五條都只看個股，沒有一條看大盤，所以大盤一直跌，它還是繼續選股。`,
   `候選常常有一兩百檔，要靠分數選。我回頭檢查發現兩個漏洞。第一，分數有上限，有 19 天第 5 名有 10 檔以上同分，等於看排序決定。第二，同時最多 12 檔，但是沒買的建議也占名額，平均占掉快 5 個，有 13 天名額全滿，完全不能選新的。`,
   `用南電走一遍。月線在季線上面，股價剛好拉回月線附近，RSI 52，營收年增 57.8%，每一條都過，總分 1.1。停損算出來是 1,185，換算成 257 股。隔天買在 1,370，10 月 30 日跳空跌破停損，賠 5.6 萬。外資那 5 天賣超 5,606 張，系統有資料，但這兩條規則不看。`,
-  `同一天我也買了南電。規則組買 257 股，AI 組因為部位太小沒買，我買了兩張。規則組賠 5.6 萬，我賠 115.8 萬。而且我早上 8 點 26 分在 Discord 按了略過，10 點 01 分又自己跑去買。選到同一檔股票，差別在買多少和有沒有停損。`,
+  `同一天我也買了南電。規則組買 257 股，AI 組因為部位太小沒買，我買了兩張。規則組跌破停損就賣，賠 5.6 萬。我沒有設停損，一張拖到 11 月 5 日才賣，另一張到現在還留著，合計賠 115.8 萬。選到同一檔股票，差別在買多少和有沒有停損。`,
   `規則組平倉 25 筆，賺 8 筆、賠 17 筆。賠的次數多，但每筆賠得少，靠前四名補回七成。賠最多的剛好也是南電。`,
   `系統每週統計每條規則的成績。只有投信作帳平均是賺的。帳戶賠最多的是法人連買，11 筆只有 2 筆賺。營收成長的勝率只有 16%，偏偏我手動買的四檔股票，理由都有營收成長。`,
   `系統會自動停用成績差的規則。10 月底停掉拉回月線，11 月停掉營收成長和法人連買，之後幾乎只剩突破前高可以用。問題是要先賠夠多筆才會停，而且停用後幾乎沒有新紀錄，行情變好也很難恢復。`,
   `把兩組放在一起看。停損每次大概就賠 1R，有照計畫。到第二目標平均賺 2.3R。規則組是停損 3 次換 1 次到目標，AI 組是 5 次換 1 次，所以 AI 組賠得比較多。`,
   `這是我覺得最意外的結果。有一批建議因為打折後部位太小，帳戶沒有買。這些沒買的已經結案 39 筆，只有 2 筆會賺。這是事後看的，樣本也不多，但至少這三個月，控制部位比選股有用。`,
   `最後比較兩組。AI 組的勝率高一點，但賠得比較多。規則組扣成本前是小賺的。不過 AI 組只有 11 筆平倉，而且只遇過下跌行情，所以現在還不能下結論。`,
-  `（初稿）接下來要改六件事：有數字的失效條件每天自動檢查、規則要看大盤、名額和同分的算法要修、滑價要算進去、我自己下單要照系統算的張數、系統停掉要通知我。這學期學到最貴的一件事，是風控不能只管程式，也要管我自己。謝謝大家。`,
-  `每則建議底下有兩個按鈕，略過和已進場。我按略過而且已經結案的 16 筆，有 14 筆真的賠錢。按進場的 5 筆，3 筆賠、1 筆賺、1 筆還沒結束。不過系統的建議本來就有八成賠錢，所以也不算我厲害。`,
-  `穩定度的部分，失敗率 1.6%，大部分集中在 9 月 29 日網路連不上。比較嚴重的是有兩段時間完全沒在跑，其中一段隔天就是 11 月 18 日的急殺。如果是真的下單，那幾天等於沒有停損。`,
+  `（初稿）接下來要改五件事：有數字的失效條件每天自動檢查、規則要看大盤、名額和同分的算法要修、滑價要算進去、我自己下單要照系統算的張數。這學期學到最貴的一件事，是風控不能只管程式，也要管我自己。謝謝大家。`,
   `資料都來自系統自己留下的紀錄，報告時不用念。`,
 ];
 // @notes-end
@@ -1128,5 +1070,5 @@ export default [
   PartAi, AiFlow, Debate, AiLog, Case6672, Case3702, Case2412, Arbiter,
   PartRule, RuleEntry, RuleScore, RuleExample, SameDay, RuleLog, Signals, RuleRetire,
   Exits, Filter, Limits, Next,
-  Buttons, Ops, Sources,
+  Sources,
 ] satisfies Page[];

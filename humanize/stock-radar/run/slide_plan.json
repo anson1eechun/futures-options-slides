@@ -226,29 +226,13 @@
   {
     "slide_id": "S29",
     "role": "action",
-    "title": "接下來要改的六件事",
+    "title": "接下來要改的五件事",
     "speaker_intent": "收在具體改進。",
     "media": "",
     "recommended_renderer": "open-slide"
   },
   {
     "slide_id": "S30",
-    "role": "appendix",
-    "title": "我按略過的，比我按進場的準",
-    "speaker_intent": "備用，有人問到我的按鈕紀錄再講。",
-    "media": "",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S31",
-    "role": "appendix",
-    "title": "三個月跑了 8,552 次排程，失敗 134 次，還有兩段沒在跑",
-    "speaker_intent": "備用，有人問到系統穩不穩再講。",
-    "media": "",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S32",
     "role": "appendix",
     "title": "資料來源",
     "speaker_intent": "備查。",
