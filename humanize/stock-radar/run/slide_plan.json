@@ -201,14 +201,6 @@
   },
   {
     "slide_id": "S26",
-    "role": "insight",
-    "title": "被擋掉沒買的 39 筆，只有 2 筆會賺",
-    "speaker_intent": "最意外的發現：部位控管比選股有用。",
-    "media": "",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S27",
     "role": "limits",
     "title": "還不能說 AI 有沒有比較會選股",
     "speaker_intent": "誠實講限制。",
@@ -216,7 +208,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S28",
+    "slide_id": "S27",
     "role": "action",
     "title": "接下來要改的五件事",
     "speaker_intent": "收在具體改進。",
@@ -224,7 +216,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S29",
+    "slide_id": "S28",
     "role": "appendix",
     "title": "資料來源",
     "speaker_intent": "備查。",

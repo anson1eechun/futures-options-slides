@@ -118,39 +118,6 @@
   },
   {
     "slide_id": "S05",
-    "role": "method",
-    "title": "策略：只做多，等拉回到支撐附近才買",
-    "message": "進場看五種依據，出場沒有事先設停損",
-    "visible_content": [
-      "技術面",
-      "籌碼面",
-      "基本面",
-      "消息面",
-      "委託力道",
-      "出場"
-    ],
-    "speaker_intent": "交代判斷依據，也誠實寫出哪些沒做到。",
-    "media": {
-      "image": {
-        "needed": false,
-        "kind": "none",
-        "purpose": "",
-        "asset_path": ""
-      },
-      "diagram": {
-        "needed": false,
-        "kind": "none"
-      },
-      "video": {
-        "needed": false,
-        "kind": "none"
-      }
-    },
-    "layout_hint": "open-slide 1920x1080，淺色底配深色 K 線圖，黃色只用在我的成交價",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S06",
     "role": "evidence",
     "title": "16 筆紀錄，沒有一筆放空",
     "message": "期貨 7 筆、現股 9 筆，方向全部是做多",
@@ -180,7 +147,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S07",
+    "slide_id": "S06",
     "role": "evidence",
     "title": "10/8 買大台 2 口：把 5 萬點前的下跌當成回檔",
     "message": "趨勢往上就買，但外資站在另一邊",
@@ -209,7 +176,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S08",
+    "slide_id": "S07",
     "role": "evidence",
     "title": "查證 10/8：美股創高、委買 1.50 倍、外資賣超 758.5 億",
     "message": "三個數字都查得到出處",
@@ -239,7 +206,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S09",
+    "slide_id": "S08",
     "role": "evidence",
     "title": "10/21 大台結算：沒設停損，兩口賠 118 萬",
     "message": "CPI 高於預期後急跌，部位抱到結算",
@@ -268,7 +235,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S10",
+    "slide_id": "S09",
     "role": "evidence",
     "title": "10/22 買小台 1 口：外資轉買，改用小台降低槓桿",
     "message": "只看一天買超就進場，訊號太弱",
@@ -297,7 +264,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S11",
+    "slide_id": "S10",
     "role": "evidence",
     "title": "10/14 到 10/22：CPI 3.7%、期貨跌 1,819 點、外資只買一天",
     "message": "CPI、期貨跌點和外資買賣超都查得到出處",
@@ -328,7 +295,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S12",
+    "slide_id": "S11",
     "role": "evidence",
     "title": "10/22 買南電 2 張：營收創 45 個月新高，股價回檔 14%",
     "message": "基本面很好，但本益比 157 倍，外資在賣",
@@ -357,7 +324,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S13",
+    "slide_id": "S12",
     "role": "evidence",
     "title": "查證南電：9 月營收 55.86 億，創 45 個月新高",
     "message": "上次比它高是 2022 年 12 月",
@@ -386,7 +353,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S14",
+    "slide_id": "S13",
     "role": "evidence",
     "title": "南電：目標價 2,000、本益比 157 倍、外資在賣",
     "message": "看多和看空的證據當時都查得到",
@@ -417,7 +384,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S15",
+    "slide_id": "S14",
     "role": "evidence",
     "title": "10/22 買尖點 2 張：營收連 7 個月月增",
     "message": "和南電同一天買，兩檔占資金 37%",
@@ -446,7 +413,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S16",
+    "slide_id": "S15",
     "role": "evidence",
     "title": "查證尖點：3 月到 9 月營收連 7 個月月增",
     "message": "3 月到 9 月的月增率都是正的",
@@ -475,7 +442,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S17",
+    "slide_id": "S16",
     "role": "evidence",
     "title": "11/5 賣出南電、尖點各 1 張：跌破日線 Vegas 通道",
     "message": "停損有做，但太晚，而且只賣一半",
@@ -504,7 +471,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S18",
+    "slide_id": "S17",
     "role": "evidence",
     "title": "查證 11/5 賣出：跌破 Vegas 通道，外資也在賣",
     "message": "跌破通道和外資賣超都對得上",
@@ -533,7 +500,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S19",
+    "slide_id": "S18",
     "role": "evidence",
     "title": "11/5 買陽明 2 張：運價連四週漲，股價淨值比 0.67",
     "message": "比大盤抗跌，但部位只有 1.2%",
@@ -562,7 +529,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S20",
+    "slide_id": "S19",
     "role": "evidence",
     "title": "查證陽明：運價連四週漲，股價淨值比 0.67",
     "message": "運價、淨值比、營收和外資都查得到出處",
@@ -592,36 +559,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S21",
-    "role": "evidence",
-    "title": "11/18 小台結算：虧損是保證金的兩倍",
-    "message": "結算價 40,024，虧 34.9 萬，保證金只有 17.5 萬",
-    "visible_content": [
-      "消息、籌碼兩個原因",
-      "外資淨空單從 87,297 增加到 97,896 口"
-    ],
-    "speaker_intent": "用數字說明期貨虧損可以超過保證金。",
-    "media": {
-      "image": {
-        "needed": true,
-        "kind": "chart",
-        "purpose": "11/18 小台結算日 5 分 K",
-        "asset_path": "trading-slides/slides/trading-report/assets/mxf_1118.png"
-      },
-      "diagram": {
-        "needed": false,
-        "kind": "none"
-      },
-      "video": {
-        "needed": false,
-        "kind": "none"
-      }
-    },
-    "layout_hint": "open-slide 1920x1080，淺色底配深色 K 線圖，黃色只用在我的成交價",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S22",
+    "slide_id": "S20",
     "role": "evidence",
     "title": "11/26 加買尖點 1 張：股價腰斬後攤平",
     "message": "營收還在成長，但這筆是在攤平虧損",
@@ -650,7 +588,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S23",
+    "slide_id": "S21",
     "role": "evidence",
     "title": "查證 11/26 加買尖點：營收第 8 個月月增，但投信在賣",
     "message": "營收續增，但投信兩天賣超 2,331 張",
@@ -680,98 +618,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S24",
-    "role": "evidence",
-    "title": "12/8 買大台 1 口：前一天大跌 2,077 點，搶反彈",
-    "message": "趨勢往下還做多，又碰上聯準會升息",
-    "visible_content": [
-      "消息、技術、委託三個理由",
-      "外資淨空單 96,978 口",
-      "賣權買權比 54.9%"
-    ],
-    "speaker_intent": "逆勢搶反彈，且沒有避開重要會議。",
-    "media": {
-      "image": {
-        "needed": true,
-        "kind": "chart",
-        "purpose": "12/8 大台 5 分 K",
-        "asset_path": "trading-slides/slides/trading-report/assets/txf_1208.png"
-      },
-      "diagram": {
-        "needed": false,
-        "kind": "none"
-      },
-      "video": {
-        "needed": false,
-        "kind": "none"
-      }
-    },
-    "layout_hint": "open-slide 1920x1080，淺色底配深色 K 線圖，黃色只用在我的成交價",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S25",
-    "role": "evidence",
-    "title": "查證 11/18 和 12/8：急殺、史上第四大跌點、升息",
-    "message": "新聞和委託、選擇權數字都查得到出處",
-    "visible_content": [
-      "新聞三則",
-      "證交所委託統計",
-      "期交所買賣權比"
-    ],
-    "speaker_intent": "放出查詢截圖，證明前面引用的數字。",
-    "media": {
-      "image": {
-        "needed": true,
-        "kind": "chart",
-        "purpose": "查證截圖",
-        "asset_path": "trading-slides/slides/trading-report/assets/ev_n_1207.png"
-      },
-      "diagram": {
-        "needed": false,
-        "kind": "none"
-      },
-      "video": {
-        "needed": false,
-        "kind": "none"
-      }
-    },
-    "layout_hint": "open-slide 1920x1080，淺色底配深色 K 線圖，黃色只用在我的成交價",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S26",
-    "role": "evidence",
-    "title": "查證外資台指期：查了四天，四天都是大量淨空單",
-    "message": "外資淨空單一直在 8 萬口以上",
-    "visible_content": [
-      "10/8",
-      "10/22",
-      "11/17",
-      "12/7"
-    ],
-    "speaker_intent": "放出查詢截圖，證明前面引用的數字。",
-    "media": {
-      "image": {
-        "needed": true,
-        "kind": "chart",
-        "purpose": "查證截圖",
-        "asset_path": "trading-slides/slides/trading-report/assets/ev_oi_1117.png"
-      },
-      "diagram": {
-        "needed": false,
-        "kind": "none"
-      },
-      "video": {
-        "needed": false,
-        "kind": "none"
-      }
-    },
-    "layout_hint": "open-slide 1920x1080，淺色底配深色 K 線圖，黃色只用在我的成交價",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S27",
+    "slide_id": "S22",
     "role": "evidence",
     "title": "12/15 買金像電 3 張：目前唯一賺錢的部位",
     "message": "本益比降到 19.2 倍才買，比南電那次合理",
@@ -800,7 +647,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S28",
+    "slide_id": "S23",
     "role": "evidence",
     "title": "查證金像電：營收年增 71.81%，本益比從 42.9 降到 19.2",
     "message": "營收、本益比和法人買賣超都查得到出處",
@@ -830,95 +677,7 @@
     "recommended_renderer": "open-slide"
   },
   {
-    "slide_id": "S29",
-    "role": "evidence",
-    "title": "12/16 大台結算：盤中反彈 2,000 點，還是賠 43.6 萬",
-    "message": "三次期貨都抱到結算，三次都賠",
-    "visible_content": [
-      "損益 -43.6 萬",
-      "目前持股四檔"
-    ],
-    "speaker_intent": "收尾期貨部位，並交代現在還有什麼。",
-    "media": {
-      "image": {
-        "needed": true,
-        "kind": "chart",
-        "purpose": "12/16 大台結算日 5 分 K",
-        "asset_path": "trading-slides/slides/trading-report/assets/txf_1216.png"
-      },
-      "diagram": {
-        "needed": false,
-        "kind": "none"
-      },
-      "video": {
-        "needed": false,
-        "kind": "none"
-      }
-    },
-    "layout_hint": "open-slide 1920x1080，淺色底配深色 K 線圖，黃色只用在我的成交價",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S30",
-    "role": "insight",
-    "title": "虧到保證金 25% 就停損，期貨可以少賠 140 萬",
-    "message": "三筆期貨實際 -196.7 萬，停損後約 -57.0 萬",
-    "visible_content": [
-      "三筆實際與停損對照長條圖"
-    ],
-    "speaker_intent": "用試算證明最該改的是停損。",
-    "media": {
-      "image": {
-        "needed": false,
-        "kind": "none",
-        "purpose": "",
-        "asset_path": ""
-      },
-      "diagram": {
-        "needed": false,
-        "kind": "none"
-      },
-      "video": {
-        "needed": false,
-        "kind": "none"
-      }
-    },
-    "layout_hint": "open-slide 1920x1080，淺色底配深色 K 線圖，黃色只用在我的成交價",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S31",
-    "role": "takeaway",
-    "title": "下次要改的四件事",
-    "message": "停損、槓桿、外資期貨、集中度",
-    "visible_content": [
-      "停損 25%",
-      "契約價值不超過本金",
-      "淨空單增加就減碼或買 Put",
-      "單一族群上限 20%"
-    ],
-    "speaker_intent": "把檢討變成可執行的規則。",
-    "media": {
-      "image": {
-        "needed": false,
-        "kind": "none",
-        "purpose": "",
-        "asset_path": ""
-      },
-      "diagram": {
-        "needed": false,
-        "kind": "none"
-      },
-      "video": {
-        "needed": false,
-        "kind": "none"
-      }
-    },
-    "layout_hint": "open-slide 1920x1080，淺色底配深色 K 線圖，黃色只用在我的成交價",
-    "recommended_renderer": "open-slide"
-  },
-  {
-    "slide_id": "S32",
+    "slide_id": "S24",
     "role": "close",
     "title": "資料來源",
     "message": "數字來自交易平台和證交所、期交所等公開資料",
