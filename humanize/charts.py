@@ -80,7 +80,7 @@ tv('1021','txf_1021',490,'46,650','最後結算價 46,650',480)
 tv('1022','mxf_1022',267-(47000-46900)*.3763,'47,000','09:46 買進 47,000 × 1 口',1115,281)
 # TAIEX daily with trade markers
 D=[r for r in json.load(open('data/d_TWII.json')) if r[0]>='2026-09-21']
-if D[-1][0]!='2026-12-16': print('last',D[-1])
+if D[-1][0]!='2026-12-23': print('last',D[-1])
 i0={r[0]:i for i,r in enumerate(D)}
 w,h,s=1720,640,2; fs=lambda x:x*s*72/200
 f=plt.figure(figsize=(w*s/200,h*s/200),dpi=200,facecolor=BG); a=f.add_axes([.012,.085,.925,.88],facecolor=BG)
@@ -98,7 +98,7 @@ mk('2026-12-15','12/15\n金像電',True,1300)
 for day,t,yy in [('2026-10-15','10/14 CPI\n年增 3.7%',50900),('2026-11-04','11/4 美國\n期中選舉開票',47600),('2026-11-18','11/18 輝達財報\n11 月合約結算',44600),('2026-12-07','12/7 單日\n跌 2,077 點',45200)]:
     i=i0[day]; a.plot([i,i],[D[i][2]+150,yy-150],color=MU,lw=1.6,ls=':',zorder=2); a.text(i,yy,t,color=TX,fontsize=fs(22),ha='center',va='bottom',linespacing=1.25)
 a.set_ylim(31800,53800); a.set_xlim(-1,len(D)+1.2); a.yaxis.tick_right(); a.yaxis.set_major_formatter(lambda y,_:f'{y:,.0f}'); a.grid(color=GR,lw=1); a.tick_params(colors=MU,labelsize=fs(21),length=0)
-tk=[i for i,r in enumerate(D) if r[0][5:] in('10-01','10-15','11-02','11-16','12-01','12-16')]; a.set_xticks(tk,[D[i][0][5:].replace('-','/').lstrip('0') for i in tk])
+tk=[i for i,r in enumerate(D) if r[0][5:] in('10-01','10-15','11-02','11-16','12-01','12-16','12-23')]; a.set_xticks(tk,[D[i][0][5:].replace('-','/').lstrip('0') for i in tk])
 [sp.set_visible(False) for sp in a.spines.values()]
 f.savefig(OUT+'taiex.png',facecolor=BG); print('taiex',len(D),D[-1], 'high',max(D,key=lambda r:r[2])[:3],'low',min(D,key=lambda r:r[3]))
 # 日線＋Vegas 通道（EMA144/169），11/5 出場理由的查證圖

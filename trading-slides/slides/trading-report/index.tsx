@@ -91,20 +91,20 @@ const PageNo = ({ color = muted }: { color?: string }) => {
 
 const Cover: Page = () => (
   <div style={{ ...fill, background: ink, color: '#F4F6F5' }}>
-    <svg viewBox="0 0 1920 600" style={{ position: 'absolute', left: 0, top: 440, width: 1920, height: 600 }} role="img" aria-label="加權指數 9 月 21 日到 12 月 16 日收盤走勢">
+    <svg viewBox="0 0 1920 600" style={{ position: 'absolute', left: 0, top: 440, width: 1920, height: 600 }} role="img" aria-label="加權指數 9 月 21 日到 12 月 23 日收盤走勢">
       <polyline
-        points="0.0,91.5 33.7,88.6 67.4,75.9 101.1,80.6 134.7,94.6 168.4,83.6 202.1,69.0 235.8,64.7 269.5,20.8 303.2,16.9 336.8,17.5 370.5,35.0 404.2,35.4 437.9,69.4 471.6,59.3 505.3,118.0 538.9,113.0 572.6,123.3 606.3,142.0 640.0,120.9 673.7,150.9 707.4,149.0 741.1,115.7 774.7,139.4 808.4,180.3 842.1,190.7 875.8,247.8 909.5,260.5 943.2,309.3 976.8,375.6 1010.5,306.2 1044.2,268.9 1077.9,214.2 1111.6,255.5 1145.3,234.8 1178.9,328.2 1212.6,361.8 1246.3,358.2 1280.0,420.8 1313.7,505.7 1347.4,478.1 1381.1,360.7 1414.7,429.0 1448.4,395.1 1482.1,389.6 1515.8,325.4 1549.5,310.5 1583.2,320.7 1616.8,292.6 1650.5,330.9 1684.2,404.5 1717.9,401.3 1751.6,413.5 1785.3,404.8 1818.9,478.0 1852.6,470.4 1886.3,503.2 1920.0,476.1"
+        points="0.0,91.5 31.0,88.6 61.9,75.9 92.9,80.6 123.9,94.6 154.8,83.6 185.8,69.0 216.8,64.7 247.7,20.8 278.7,16.9 309.7,17.5 340.6,35.0 371.6,35.4 402.6,69.4 433.5,59.3 464.5,118.0 495.5,113.0 526.5,123.3 557.4,142.0 588.4,120.9 619.4,150.9 650.3,149.0 681.3,115.7 712.3,139.4 743.2,180.3 774.2,190.7 805.2,247.8 836.1,260.5 867.1,309.3 898.1,375.6 929.0,306.2 960.0,268.9 991.0,214.2 1021.9,255.5 1052.9,234.8 1083.9,328.2 1114.8,361.8 1145.8,358.2 1176.8,420.8 1207.7,505.7 1238.7,478.1 1269.7,360.7 1300.6,429.0 1331.6,395.1 1362.6,389.6 1393.5,325.4 1424.5,310.5 1455.5,320.7 1486.5,292.6 1517.4,330.9 1548.4,404.5 1579.4,401.3 1610.3,413.5 1641.3,404.8 1672.3,478.0 1703.2,470.4 1734.2,503.2 1765.2,476.1 1796.1,426.5 1827.1,420.4 1858.1,382.1 1889.0,412.3 1920.0,461.8"
         fill="none"
         stroke="#7C8798"
         strokeWidth={5}
         strokeLinejoin="round"
       />
-      <circle cx={370.5} cy={35} r={13} fill="#FFD60A" />
-      <circle cx={673.7} cy={150.9} r={13} fill="#FFD60A" />
-      <circle cx={943.2} cy={309.3} r={13} fill="#FFD60A" />
-      <circle cx={1448.4} cy={395.1} r={13} fill="#FFD60A" />
-      <circle cx={1717.9} cy={401.3} r={13} fill="#FFD60A" />
-      <circle cx={1886.3} cy={503.2} r={13} fill="#FFD60A" />
+      <circle cx={340.6} cy={35.0} r={13} fill="#FFD60A" />
+      <circle cx={619.4} cy={150.9} r={13} fill="#FFD60A" />
+      <circle cx={867.1} cy={309.3} r={13} fill="#FFD60A" />
+      <circle cx={1331.6} cy={395.1} r={13} fill="#FFD60A" />
+      <circle cx={1579.4} cy={401.3} r={13} fill="#FFD60A" />
+      <circle cx={1734.2} cy={503.2} r={13} fill="#FFD60A" />
     </svg>
     <h1
       style={{
@@ -141,57 +141,57 @@ const Cover: Page = () => (
 
 const Result: Page = () => (
   <div style={fill}>
-    <h2 style={{ position: 'absolute', left: 80, top: 60, width: 1760, margin: 0, fontFamily: 'var(--osd-font-display)', fontSize: 52, fontWeight: 700, lineHeight: '68px' }}>1,000 萬剩 643 萬，幾乎都虧在期貨、南電和尖點</h2>
+    <h2 style={{ position: 'absolute', left: 80, top: 60, width: 1760, margin: 0, fontFamily: 'var(--osd-font-display)', fontSize: 52, fontWeight: 700, lineHeight: '68px' }}>1,000 萬剩 615 萬，幾乎都虧在期貨、南電和尖點</h2>
     <div style={{ position: 'absolute', left: 80, top: 190, width: 560 }}>
       <div style={{ fontSize: 30, lineHeight: '42px', color: muted }}>總損益</div>
-      <div style={{ fontSize: 104, lineHeight: '130px', fontWeight: 700, color: loss }}>-357 萬</div>
+      <div style={{ fontSize: 104, lineHeight: '130px', fontWeight: 700, color: loss }}>-385 萬</div>
       <div style={{ height: 2, background: rule, margin: '40px 0 34px' }} />
       <div style={{ fontSize: 30, lineHeight: '42px', color: muted }}>我的報酬率</div>
-      <div style={{ fontSize: 60, lineHeight: '78px', fontWeight: 700, color: loss }}>-35.7%</div>
+      <div style={{ fontSize: 60, lineHeight: '78px', fontWeight: 700, color: loss }}>-38.5%</div>
       <div style={{ fontSize: 30, lineHeight: '42px', color: muted, marginTop: 34 }}>同期加權指數</div>
-      <div style={{ fontSize: 60, lineHeight: '78px', fontWeight: 700 }}>-26.0%</div>
-      <p style={{ margin: '16px 0 0', fontSize: 28, lineHeight: '42px' }}>10/7 收 49,806，12/16 收 36,867</p>
+      <div style={{ fontSize: 60, lineHeight: '78px', fontWeight: 700 }}>-25.2%</div>
+      <p style={{ margin: '16px 0 0', fontSize: 28, lineHeight: '42px' }}>10/7 收 49,806，12/23 收 37,271</p>
     </div>
     <div style={{ position: 'absolute', left: 760, top: 190, width: 1080 }}>
       <div style={{ fontSize: 30, lineHeight: '42px', color: muted, marginBottom: 24 }}>各商品損益（萬元）</div>
       <div style={{ display: 'flex', alignItems: 'center', height: 84 }}>
-        <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>10 月大台</div>
+        <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>南電</div>
         <div style={{ width: 700, height: 48, background: loss }} />
+        <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-121.5</div>
+      </div>
+      <div style={{ display: 'flex', alignItems: 'center', height: 84 }}>
+        <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>10 月大台</div>
+        <div style={{ width: 682, height: 48, background: loss }} />
         <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-118.4</div>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', height: 84 }}>
-        <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>南電</div>
-        <div style={{ width: 685, height: 48, background: loss }} />
-        <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-115.8</div>
-      </div>
-      <div style={{ display: 'flex', alignItems: 'center', height: 84 }}>
         <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>尖點</div>
-        <div style={{ width: 297, height: 48, background: loss }} />
-        <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-50.2</div>
+        <div style={{ width: 313, height: 48, background: loss }} />
+        <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-54.3</div>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', height: 84 }}>
         <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>12 月大台</div>
-        <div style={{ width: 258, height: 48, background: loss }} />
+        <div style={{ width: 251, height: 48, background: loss }} />
         <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-43.6</div>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', height: 84 }}>
         <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>11 月小台</div>
-        <div style={{ width: 206, height: 48, background: loss }} />
+        <div style={{ width: 201, height: 48, background: loss }} />
         <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-34.9</div>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', height: 84 }}>
-        <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>陽明</div>
-        <div style={{ width: 7, height: 48, background: loss }} />
-        <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-1.1</div>
+        <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>金像電</div>
+        <div style={{ width: 72, height: 48, background: loss }} />
+        <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-12.4</div>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', height: 84 }}>
-        <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>金像電</div>
-        <div style={{ width: 43, height: 48, background: gain }} />
-        <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: gain }}>+7.3</div>
+        <div style={{ width: 170, fontSize: 30, lineHeight: '42px' }}>陽明</div>
+        <div style={{ width: 2, height: 48, background: loss }} />
+        <div style={{ width: 170, marginLeft: 18, fontSize: 32, lineHeight: '44px', fontWeight: 700, color: loss }}>-0.2</div>
       </div>
     </div>
     <p style={{ position: 'absolute', left: 80, top: 912, width: 1760, margin: 0, fontSize: 28, lineHeight: '42px' }}>說輸給大盤太難聽，我是跌得比大盤快。</p>
-    <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>資料：股市大富翁帳戶頁，12/16 收盤後。損益含手續費和稅，還沒賣的股票用 12/16 收盤價計算。</p>
+    <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>資料：股市大富翁帳戶頁，12/23 收盤後。損益含手續費和稅，還沒賣的股票用 12/23 收盤價計算。</p>
     <PageNo />
   </div>
 );
@@ -213,7 +213,7 @@ const Market: Page = () => (
       </div>
       <div style={{ flex: 1 }}>
         <div style={{ fontSize: 24, lineHeight: '34px', color: muted }}>11/5</div>
-        <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: 'var(--osd-text)' }}>41,574</div>
+        <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: 'var(--osd-text)' }}>41,575</div>
       </div>
       <div style={{ flex: 1 }}>
         <div style={{ fontSize: 24, lineHeight: '34px', color: muted }}>11/26</div>
@@ -407,7 +407,7 @@ const Log: Page = () => (
         <div style={{ textAlign: 'right' }}>-625,891</div>
       </div>
     </div>
-    <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>資料：股市大富翁的交易紀錄，時間是平台上的成交時間。</p>
+    <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>資料：股市大富翁的交易紀錄，時間是平台上的成交時間。12/16 結算後到 12/23 沒有新交易。</p>
     <PageNo />
   </div>
 );
@@ -677,7 +677,7 @@ const T1105S: Page = () => (
     <div style={{ position: 'absolute', left: 990, top: 744, width: 850 }}>
       <h3 style={{ margin: 0, fontSize: 32, fontWeight: 700, lineHeight: '44px' }}>結果與檢討</h3>
       <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>南電賠 23.6%、尖點賠 31.5%，合計 47.7 萬。</p>
-      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>兩檔當天都收跌停，賣是對的，但停損太晚，又只賣一半。留下的 1 張南電到 12/16 虧 62.8%。</p>
+      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>兩檔當天都收跌停，賣是對的，但停損太晚，又只賣一半。留下的 1 張南電到 12/23 虧 67.1%。</p>
     </div>
     <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>圖：依 Yahoo Finance 5 分 K 繪製，黃線是我的賣出價，藍線是 VWAP。資料：證交所。</p>
     <PageNo />
@@ -703,8 +703,8 @@ const T1105Y: Page = () => (
         <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: 'var(--osd-text)' }}>1.2%</div>
       </div>
       <div style={{ flex: 1 }}>
-        <div style={{ fontSize: 24, lineHeight: '34px', color: muted }}>12/16 收盤</div>
-        <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: loss }}>55.7</div>
+        <div style={{ fontSize: 24, lineHeight: '34px', color: muted }}>12/23 收盤</div>
+        <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: loss }}>60.2</div>
       </div>
     </div>
     <p style={{ position: 'absolute', left: 80, top: 936, width: 1110, margin: 0, fontSize: 28, lineHeight: '42px' }}>{''}<br />{''}</p>
@@ -724,7 +724,7 @@ const T1105Y: Page = () => (
       </div>
       <div style={{ height: 2, background: rule, margin: '30px 0 26px' }} />
       <h3 style={{ margin: 0, fontSize: 32, fontWeight: 700, lineHeight: '44px' }}>結果與檢討</h3>
-      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>股價跌 8.5%，比大盤的 11.3% 抗跌。</p>
+      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>股價只跌 1.1%，大盤同期跌 10.4%。</p>
       <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>方向想對了，部位卻只有 12 萬，對整個帳戶幾乎沒有幫助。</p>
     </div>
     <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>圖：依 Yahoo Finance 5 分 K 繪製。資料：證交所、經濟日報、Yahoo 股市月營收。</p>
@@ -751,8 +751,8 @@ const T1126: Page = () => (
         <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: 'var(--osd-text)' }}>381.5</div>
       </div>
       <div style={{ flex: 1 }}>
-        <div style={{ fontSize: 24, lineHeight: '34px', color: muted }}>12/16 收盤</div>
-        <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: loss }}>212.5</div>
+        <div style={{ fontSize: 24, lineHeight: '34px', color: muted }}>12/23 收盤</div>
+        <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: loss }}>192</div>
       </div>
     </div>
     <p style={{ position: 'absolute', left: 80, top: 936, width: 1110, margin: 0, fontSize: 28, lineHeight: '42px' }}>買完半小時就跌到 226.5，攤平攤到自己躺平。</p>
@@ -777,7 +777,7 @@ const T1126: Page = () => (
       <div style={{ height: 2, background: rule, margin: '30px 0 26px' }} />
       <h3 style={{ margin: 0, fontSize: 32, fontWeight: 700, lineHeight: '44px' }}>結果與檢討</h3>
       <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>買完半小時就跌破 EMA576，最低 226.5。收盤拉回 261.5，但這筆其實是在攤平。</p>
-      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>投信 11/25、11/26 賣超 2,331 張，我沒有注意到。到 12/16 又跌 16.3%。</p>
+      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>投信 11/25、11/26 賣超 2,331 張，我沒有注意到。到 12/23 又跌 24.4%。</p>
     </div>
     <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>圖：依 Yahoo Finance 5 分 K 繪製。資料：證交所、Yahoo 股市月營收。</p>
     <PageNo />
@@ -786,7 +786,7 @@ const T1126: Page = () => (
 
 const T1215: Page = () => (
   <div style={fill}>
-    <h2 style={{ position: 'absolute', left: 80, top: 60, width: 1760, margin: 0, fontFamily: 'var(--osd-font-display)', fontSize: 52, fontWeight: 700, lineHeight: '68px' }}>12/15 買金像電 3 張：目前唯一賺錢的部位</h2>
+    <h2 style={{ position: 'absolute', left: 80, top: 60, width: 1760, margin: 0, fontFamily: 'var(--osd-font-display)', fontSize: 52, fontWeight: 700, lineHeight: '68px' }}>12/15 買金像電 3 張：兩天賺 26.7 萬，一週後倒賠 12.4 萬</h2>
     <img src={c2368_1215} alt="金像電 2368 在 12 月 15 日的 5 分鐘 K 線，成交價 625" style={{ position: 'absolute', left: 80, top: 168, width: 1110, height: 554 }} />
     <p style={{ position: 'absolute', left: 80, top: 734, width: 1110, margin: 0, fontSize: 22, lineHeight: '32px', color: muted }}>黃線：我的成交價　黃點：成交的時間　藍線：VWAP</p>
     <div style={{ position: 'absolute', left: 80, top: 808, width: 1110, display: 'flex', gap: 24, borderTop: `2px solid ${rule}`, paddingTop: 20 }}>
@@ -803,11 +803,11 @@ const T1215: Page = () => (
         <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: 'var(--osd-text)' }}>18.8%</div>
       </div>
       <div style={{ flex: 1 }}>
-        <div style={{ fontSize: 24, lineHeight: '34px', color: muted }}>12/16 收盤</div>
-        <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: gain }}>653</div>
+        <div style={{ fontSize: 24, lineHeight: '34px', color: muted }}>12/23 收盤</div>
+        <div style={{ fontSize: 38, lineHeight: '52px', fontWeight: 700, color: loss }}>587</div>
       </div>
     </div>
-    <p style={{ position: 'absolute', left: 80, top: 936, width: 1110, margin: 0, fontSize: 28, lineHeight: '42px' }}>照這個賺法，再來 49 次就回本了。</p>
+    <p style={{ position: 'absolute', left: 80, top: 936, width: 1110, margin: 0, fontSize: 28, lineHeight: '42px' }}>本來算好再賺 49 次就回本，現在連這一次都還回去了。</p>
     <div style={{ position: 'absolute', left: 1240, top: 162, width: 600 }}>
       <h3 style={{ margin: 0, fontSize: 32, fontWeight: 700, lineHeight: '44px' }}>進場理由</h3>
       <div style={{ display: 'grid', gridTemplateColumns: '80px 1fr', marginTop: 14 }}>
@@ -824,8 +824,9 @@ const T1215: Page = () => (
       </div>
       <div style={{ height: 2, background: rule, margin: '30px 0 26px' }} />
       <h3 style={{ margin: 0, fontSize: 32, fontWeight: 700, lineHeight: '44px' }}>結果與檢討</h3>
-      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>隔天帳面賺 7.3 萬，但只過了一天。跌破 12/15 低點 600 就要出場。</p>
-      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>投信同兩天賣超 6,617 張，和外資對做。</p>
+      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>12/17 收 718，帳面賺 26.7 萬，我沒有賣。12/23 收 587，變成賠 12.4 萬。</p>
+      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>已經跌破 12/15 的低點 600，照原本的想法該出場，但我還抱著。</p>
+      <p style={{ margin: '14px 0 0', fontSize: 30, lineHeight: '44px' }}>投信 12/11、12/14 反而賣超 6,617 張。</p>
     </div>
     <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>圖：依 Yahoo Finance 5 分 K 繪製。資料：證交所、Yahoo 股市月營收。</p>
     <PageNo />
@@ -836,12 +837,12 @@ const T1215: Page = () => (
 
 const VAccount: Page = () => (
   <div style={fill}>
-    <h2 style={{ position: 'absolute', left: 80, top: 60, width: 1760, margin: 0, fontFamily: 'var(--osd-font-display)', fontSize: 52, fontWeight: 700, lineHeight: '68px' }}>平台帳戶頁：累積虧損 3,566,686 元</h2>
+    <h2 style={{ position: 'absolute', left: 80, top: 60, width: 1760, margin: 0, fontFamily: 'var(--osd-font-display)', fontSize: 52, fontWeight: 700, lineHeight: '68px' }}>平台帳戶頁：累積虧損 3,853,410 元</h2>
     <div style={{ position: 'absolute', left: 80, top: 150, width: 860, display: 'flex', flexDirection: 'column', gap: 22 }}>
       <div style={{ width: 860 }}>
         <div style={{ fontSize: 28, lineHeight: '40px', fontWeight: 700 }}>帳戶總覽</div>
-        <div style={{ fontSize: 22, lineHeight: '30px', color: muted, marginBottom: 8 }}>期初 1,000 萬，報酬率 -35.67%</div>
-        <img src={ev_overview} alt="帳戶總覽（期初 1,000 萬，報酬率 -35.67%）" style={{ display: 'block', width: 860, height: 552, border: `1px solid ${rule}`, boxSizing: 'border-box' }} />
+        <div style={{ fontSize: 22, lineHeight: '30px', color: muted, marginBottom: 8 }}>期初 1,000 萬，報酬率 -38.53%</div>
+        <img src={ev_overview} alt="帳戶總覽（期初 1,000 萬，報酬率 -38.53%）" style={{ display: 'block', width: 860, height: 552, border: `1px solid ${rule}`, boxSizing: 'border-box' }} />
       </div>
     </div>
     <div style={{ position: 'absolute', left: 980, top: 150, width: 860, display: 'flex', flexDirection: 'column', gap: 22 }}>
@@ -852,7 +853,7 @@ const VAccount: Page = () => (
       </div>
     </div>
     <p style={{ position: 'absolute', left: 980, top: 620, width: 860, margin: 0, fontSize: 28, lineHeight: '42px', translate: '0px 370px' }}>綠色寫虧損 看起來很環保。</p>
-    <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>截圖：股市大富翁「10501 期貨與選擇權交易實務」競技場，2026/12/16 收盤後。</p>
+    <p style={{ position: 'absolute', left: 80, top: 1002, width: 1560, margin: 0, fontSize: 22, lineHeight: '30px', color: muted }}>截圖：股市大富翁「10501 期貨與選擇權交易實務」競技場，2026/12/23 收盤後。</p>
     <PageNo />
   </div>
 );
@@ -1137,7 +1138,7 @@ const Sources: Page = () => (
     <div style={{ position: 'absolute', left: 80, top: 176, width: 1760 }}>
       <div style={{ display: 'grid', gridTemplateColumns: '330px 1fr', columnGap: 40, padding: '27px 0', borderTop: `2px solid ${rule}`, fontSize: 28, lineHeight: '42px' }}>
         <div style={{ fontWeight: 700 }}>交易紀錄和損益</div>
-        <div>股市大富翁「10501 期貨與選擇權交易實務」競技場，2026/10/8 到 12/16，16 筆</div>
+        <div>股市大富翁「10501 期貨與選擇權交易實務」競技場，2026/10/8 到 12/23，16 筆</div>
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: '330px 1fr', columnGap: 40, padding: '27px 0', borderTop: `2px solid ${rule}`, fontSize: 28, lineHeight: '42px' }}>
         <div style={{ fontWeight: 700 }}>K 線圖</div>
@@ -1173,9 +1174,9 @@ export const meta: SlideMeta = {
 // @notes-begin (generated from humanize/plan.py)
 export const notes: (string | undefined)[] = [
   `大家好，我是李鈞盛。這學期我用 1,000 萬元的模擬帳戶操作台股，期貨和股票都有做。背景這條線是加權指數，黃點是我進場的日子。可以看到指數一路往下，我卻一直在買。接下來會挑主要的幾筆，說明為什麼買，還有錯在哪裡。`,
-  `先講結果。1,000 萬剩下大約 643 萬，賠了 35.7%，同一段時間大盤跌 26%。說輸給大盤太難聽，我是跌得比大盤快。虧最多的是 10 月的兩口大台和南電，各賠一百多萬。只有最後買的金像電是賺的。`,
+  `先講結果，數字算到 12 月 23 日收盤。1,000 萬剩下大約 615 萬，賠了 38.5%，同一段時間大盤跌 25%。說輸給大盤太難聽，我是跌得比大盤快。虧最多的是南電和 10 月的兩口大台，各賠大約 120 萬。七個商品全部是賠的，連最後買的金像電也從賺變成賠。`,
   `這是股市大富翁的帳戶頁，數字跟剛才那頁一樣。平台用綠色寫虧損，整頁看起來很環保。`,
-  `這張是大盤日線。六次進場的指數，從 49,313 一路降到 36,102，每次都買在比上次低的位置。白字是影響比較大的事件：10 月的美國 CPI、11 月的期中選舉、11 月 18 日輝達財報碰上結算，還有 12 月 7 日單日跌 2,077 點。`,
+  `這張是大盤日線。六次進場的指數，從 49,313 一路降到 36,102，每次都買在比上次低的位置。白字是影響比較大的事件：10 月的美國 CPI、11 月的期中選舉、11 月 18 日輝達財報碰上結算，還有 12 月 7 日單日跌 2,077 點。12 月 21 日反彈到 3 萬 9 千多，23 日又跌了 1,396 點。`,
   `這是完整的交易紀錄，期貨 7 筆、股票 9 筆，賣出和結算都是出場，沒有任何一筆放空。後面的 K 線圖，黃線是我的成交價，黃點是成交的那一刻。大部分的交易講完會接一頁查證，放我引用的數據從哪裡查到的，那幾頁我會翻得比較快。`,
   `（初稿）第一筆是 10 月 8 日買兩口大台。前一天指數離 5 萬點只差 194 點，均線往上，美股又剛創新高，我把當天的下跌當成回檔。可是外資當天賣超 758 億，當晚夜盤我就虧了 48 萬。兩口大台的契約價值將近 2,000 萬，是本金的兩倍。買在山頂，風景真的很好。`,
   `這頁是剛才三個數字的出處。`,
@@ -1189,11 +1190,11 @@ export const notes: (string | undefined)[] = [
   `3 月到 9 月的月增率都是正的。營收連 7 個月成長，我的帳戶連 3 個月縮水。`,
   `（初稿）11 月 5 日是我唯一一次主動出場。南電跌破日線的 EMA144，尖點前一天就已經跌破通道，外資也一直在賣，所以各賣一張，合計賠 47.7 萬。兩檔當天都收跌停，賣是對的，但是太晚，而且只賣了一半。`,
   `左邊是日線，白帶就是 Vegas 通道，兩檔都跌破了。右邊是外資每天的買賣超。`,
-  `（初稿）同一天我買了兩張陽明，想避開電子股。運價連漲四週，股價只有淨值的 0.67 倍，外資三天買了一萬四千張。到 12 月 16 日跌 8.5%，比大盤少跌一些。可惜部位只有 12 萬，幫助不大。`,
+  `（初稿）同一天我買了兩張陽明，想避開電子股。運價連漲四週，股價只有淨值的 0.67 倍，外資三天買了一萬四千張。到 12 月 23 日只跌 1.1%，大盤同期跌了一成。可惜部位只有 12 萬，幫助不大。`,
   `運價連四週上漲和股價淨值比 0.67，出處都在這頁。`,
   `（初稿）尖點從 509 跌到 254，等於腰斬，我又買了一張。那時候價格離長天期均線不遠，營收也還在成長。結果買完大約半小時就跌到 226.5。說實話，這筆主要是想攤平，攤到最後自己躺平。投信那兩天也賣了兩千多張，我沒有注意到。`,
   `右上角就是我當時沒看到的投信賣超。`,
-  `（初稿）最後一筆是金像電。11 月營收年增 71.8%，股價從 995 跌到 640，本益比從 42.9 倍降到 19.2 倍，比買南電那時候合理很多。隔天賺了 7.3 萬，照這個賺法再來 49 次就回本了。但才過一天，投信也還在賣，如果跌破 12 月 15 日的低點，我就應該出場。`,
+  `（初稿）最後一筆是金像電。11 月營收年增 71.8%，股價從 995 跌到 640，本益比從 42.9 倍降到 19.2 倍，比買南電那時候合理很多。買完兩天後股價到 718，帳面賺 26.7 萬，我沒有賣。12 月 23 日跌到 587，變成賠 12.4 萬，也跌破了 12 月 15 日的低點 600。照原本的想法應該出場，但我到收盤還抱著。本來算好再賺 49 次就回本，現在連這一次都還回去了。`,
   `左邊是兩個日期的本益比，右邊是營收和法人買賣超。`,
   `這是資料來源。10 月的三張期貨圖是 TradingView 截圖，股票的 K 線圖是用 Yahoo Finance 的資料畫的，成交時間和損益都來自股市大富翁。我的報告到這裡，謝謝大家，有問題歡迎提出。`,
 ];
